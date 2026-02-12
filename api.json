@@ -1,0 +1,395 @@
+{
+  "category": "ENTITY_SPIRIT",
+
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/saci",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "saci",
+    "name": "Saci",
+    "aliases": [
+      {
+        "name": "Saci-pererê",
+        "language": "Portuguese/Tupi",
+        "region": "Brazil",
+        "meaning": "Most common variant name"
+      }
+    ],
+    "category": "ENTITY_SPIRIT",
+    "subcategory": "Trickster",
+    "tags": [
+      "brazilian",
+      "trickster",
+      "one-legged",
+      "red-cap",
+      "pipe-smoker",
+      "whirlwind",
+      "afro-brazilian",
+      "mischievous",
+      "teleportation"
+    ],
+    "status": "active",
+    "description": {
+      "summary": "Brazilian trickster spirit depicted as a one-legged black boy with a magical red cap who smokes a pipe. Known for pranks, minor chaos, and traveling in whirlwinds. Mischievous but not evil, can be captured in a bottle and will grant wishes for freedom.",
+      "full": "The Saci is a beloved trickster figure from Brazilian folklore, depicted as a black or dark-skinned boy with only one leg who wears a magical red cap and smokes a pipe. The Saci is mischievous rather than malevolent, playing pranks like burning food, scaring animals, whistling at night, braiding horses' manes, and creating minor chaos. The Saci possesses magical powers including teleportation, creating whirlwinds (which it travels inside), invisibility, and various minor magical abilities. The red cap is the source of its power - removing the cap causes the Saci to lose its abilities and allows it to be captured. According to tradition, a Saci can be trapped in a bottle using a blessed rosary, and will grant a wish in exchange for freedom. The most common variant is the Saci-pererê, though regional variations exist. The Saci is not evil, just playful and annoying - its pranks are more irritating than harmful. The figure represents a synthesis of indigenous Tupi and African cultural traditions and has become a symbol of Afro-Brazilian culture. October 31 is celebrated as Saci Day in Brazil (as an alternative to Halloween), highlighting the figure's importance to Brazilian national identity."
+    },
+    "etymology": {
+      "origin": "Combination of indigenous Tupi and African influences; 'pererê' possibly from Tupi",
+      "meaning": "Etymology debated; 'Saci-pererê' is most common full name",
+      "first_use": "Colonial/post-colonial era"
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "ENTITY_SPIRIT",
+      "type": "Trickster",
+      "subtype": "Mischievous spirit",
+      "variant": "Brazilian/Afro-Brazilian"
+    },
+    "related_phenomena": [
+      {
+        "id": "curupira",
+        "name": "Curupira",
+        "relationship": "cultural_relation",
+        "description": "Another Brazilian folklore figure, forest guardian"
+      },
+      {
+        "id": "leprechaun",
+        "name": "Leprechaun",
+        "relationship": "similar",
+        "description": "Irish trickster with magical powers"
+      },
+      {
+        "id": "puck",
+        "name": "Puck",
+        "relationship": "similar",
+        "description": "English trickster fairy"
+      },
+      {
+        "id": "duende",
+        "name": "Duende",
+        "relationship": "similar",
+        "description": "Spanish/Latin American trickster spirits"
+      }
+    ]
+  },
+
+  "characteristics": {
+    "physical": {
+      "height": {
+        "min": 0.8,
+        "max": 1.2,
+        "unit": "meters",
+        "confidence": "medium"
+      },
+      "coloration": [
+        "black or dark skin",
+        "red cap"
+      ],
+      "features": [
+        {
+          "feature": "One leg",
+          "description": "Has only one leg, hops around",
+          "frequency": "always"
+        },
+        {
+          "feature": "Red cap",
+          "description": "Magical red cap, source of power",
+          "frequency": "always"
+        },
+        {
+          "feature": "Pipe",
+          "description": "Constantly smokes a pipe",
+          "frequency": "always"
+        },
+        {
+          "feature": "Black/dark skin",
+          "description": "Dark-skinned boy appearance",
+          "frequency": "always"
+        },
+        {
+          "feature": "Child-like",
+          "description": "Appears as a young boy",
+          "frequency": "always"
+        }
+      ],
+      "morphology": "Small, one-legged black boy with red cap, constantly smoking pipe"
+    },
+    "abilities": [
+      {
+        "ability": "Teleportation",
+        "description": "Can instantly transport from place to place",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Whirlwind creation",
+        "description": "Creates and travels inside small whirlwinds",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Invisibility",
+        "description": "Can become invisible at will",
+        "frequency": "occasional",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Minor magic",
+        "description": "Various small magical tricks and pranks",
+        "frequency": "always",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Pranks",
+        "description": "Burns food, scares animals, creates mischief",
+        "frequency": "always",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Whistling",
+        "description": "Distinctive whistling sounds",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Horse braiding",
+        "description": "Braids horses' manes at night",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      }
+    ],
+    "behavior": {
+      "activity_period": "any time, especially night",
+      "disposition": "mischievous, playful, not malevolent",
+      "social_structure": "solitary",
+      "habitat_preference": [
+        "forests",
+        "rural areas",
+        "anywhere humans live",
+        "farms"
+      ],
+      "diet": "Unknown; constantly smokes pipe",
+      "patterns": [
+        "Plays pranks on people",
+        "Burns food being cooked",
+        "Scares animals, especially chickens",
+        "Whistles at night to annoy people",
+        "Braids horses' manes",
+        "Creates minor chaos and confusion",
+        "Travels in whirlwinds"
+      ]
+    }
+  },
+
+  "distribution": {
+    "range": {
+      "description": "Throughout Brazil, particularly in rural and forested areas. Part of national Brazilian culture.",
+      "continents": ["South America"],
+      "countries": ["Brazil"],
+      "regions": [
+        "All regions of Brazil",
+        "Particularly rural areas",
+        "Forests and farmlands"
+      ]
+    },
+    "hotspots": [],
+    "temporal": {
+      "first_recorded": {
+        "date": "Colonial era",
+        "circa": true,
+        "source": "Synthesis of indigenous and African traditions"
+      },
+      "peak_activity_periods": [
+        {
+          "period": "Traditional to present",
+          "description": "Active in Brazilian folklore from colonial times to present"
+        }
+      ],
+      "seasonal_patterns": "No specific seasonal patterns; active year-round"
+    }
+  },
+
+  "history": {
+    "origins": {
+      "cultural_roots": "Synthesis of indigenous Tupi and African cultural traditions, representing Afro-Brazilian cultural heritage",
+      "earliest_accounts": "Colonial and post-colonial oral traditions",
+      "folklore_connections": "Connected to global trickster traditions and Afro-Brazilian spirituality"
+    },
+    "timeline": [
+      {
+        "date": "Pre-colonial/Colonial",
+        "event": "Cultural synthesis",
+        "significance": "Indigenous and African traditions merge to create Saci figure",
+        "source": "Afro-Brazilian cultural development"
+      },
+      {
+        "date": "2005",
+        "event": "Saci Day established",
+        "significance": "October 31 declared Saci Day in Brazil as alternative to Halloween",
+        "source": "Brazilian cultural law"
+      },
+      {
+        "date": "Modern era",
+        "event": "National cultural icon",
+        "significance": "Saci becomes symbol of Brazilian identity and Afro-Brazilian culture",
+        "source": "Contemporary Brazilian culture"
+      }
+    ],
+    "modern_era": "The Saci is one of Brazil's most beloved folklore figures and a symbol of national cultural identity. October 31 is celebrated as National Saci Day (Dia do Saci) in Brazil, positioning the figure as a Brazilian alternative to Halloween. The Saci appears in children's media, literature, art, and represents Afro-Brazilian cultural heritage and pride."
+  },
+
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0,
+      "date_range": {
+        "earliest": "Traditional",
+        "latest": "Traditional"
+      }
+    },
+    "notable": [],
+    "database_path": null
+  },
+
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+
+  "theories": {
+    "paranormal": [
+      {
+        "name": "Trickster spirit",
+        "description": "Genuine mischievous spirit from Afro-Brazilian cosmology",
+        "proponents": ["Traditional Brazilian storytellers"],
+        "evidence_cited": ["Consistent folklore tradition", "Cultural significance"]
+      }
+    ],
+    "scientific": [],
+    "skeptical": [
+      {
+        "name": "Cultural synthesis figure",
+        "description": "Created from blending of indigenous Tupi and African folklore traditions",
+        "proponents": ["Folklorists", "Cultural historians"],
+        "evidence_cited": ["Indigenous and African cultural elements", "Colonial-era synthesis"]
+      },
+      {
+        "name": "Social teaching story",
+        "description": "Used to explain minor misfortunes and teach children about mischief",
+        "proponents": ["Anthropologists"],
+        "evidence_cited": ["Pranks attributed to Saci explain accidents", "Child-focused narratives"]
+      },
+      {
+        "name": "Cultural identity symbol",
+        "description": "Represents Afro-Brazilian culture and resistance to cultural imperialism",
+        "proponents": ["Cultural scholars"],
+        "evidence_cited": ["Saci Day as alternative to Halloween", "Afro-Brazilian pride symbol"]
+      }
+    ]
+  },
+
+  "cultural": {
+    "folklore": {
+      "traditions": [
+        "Afro-Brazilian oral storytelling",
+        "Indigenous Tupi influences",
+        "Brazilian national folklore"
+      ],
+      "stories": [
+        "Saci burns dinner while cook isn't looking",
+        "Horses found with elaborately braided manes each morning",
+        "Whirlwinds contain traveling Saci",
+        "Capturing Saci in bottle with rosary for wish",
+        "Removing red cap defeats Saci's power"
+      ],
+      "beliefs": "The Saci is mischievous but not evil. Its pranks are annoying but not dangerous. Can be captured and bargained with. Red cap holds its power."
+    },
+    "indigenous": {
+      "cultures": [
+        "Afro-Brazilian",
+        "Tupi (indigenous influence)",
+        "Brazilian national culture"
+      ],
+      "significance": "Symbol of Afro-Brazilian cultural heritage; represents synthesis of African and indigenous traditions; national cultural icon",
+      "sensitivity_note": "The Saci is important to Afro-Brazilian cultural identity and represents the synthesis and survival of African and indigenous traditions during colonial period.",
+      "respect_guidelines": "Acknowledge Afro-Brazilian cultural ownership. Recognize as symbol of cultural resistance and pride. Understand historical context of cultural synthesis."
+    },
+    "popular_culture": {
+      "literature": [
+        "Brazilian children's literature",
+        "Monteiro Lobato's works (famous Brazilian author)",
+        "Folklore collections"
+      ],
+      "film_tv": [
+        "Brazilian children's programs",
+        "Animated series",
+        "Brazilian films"
+      ],
+      "games": [
+        "Brazilian video games and board games"
+      ],
+      "other": [
+        "October 31 = Saci Day (national celebration)",
+        "Brazilian cartoons and comics",
+        "Cultural festivals",
+        "National cultural symbol",
+        "Afro-Brazilian pride symbol"
+      ]
+    }
+  },
+
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "Study of Afro-Brazilian cultural traditions; folklore as cultural identity; Brazilian national culture formation"
+  },
+
+  "sources": [
+    {
+      "id": "afro-brazilian-folklore",
+      "type": "cultural tradition",
+      "title": "Afro-Brazilian Oral Traditions",
+      "authors": ["Afro-Brazilian communities"],
+      "publication": "Traditional oral transmission",
+      "date": "Colonial era to present"
+    },
+    {
+      "id": "saci-day-law",
+      "type": "cultural legislation",
+      "title": "Brazilian National Saci Day",
+      "authors": ["Brazilian government"],
+      "publication": "Cultural law",
+      "date": "2005"
+    },
+    {
+      "id": "monteiro-lobato",
+      "type": "literature",
+      "title": "Works featuring Saci",
+      "authors": ["Monteiro Lobato"],
+      "publication": "Various",
+      "date": "Early 20th century"
+    }
+  ]
+}
