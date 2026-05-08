@@ -1,375 +1,184 @@
 # Saci
 
-> *"If your dinner burns and the horses are braided, the one-legged boy has visited."*
+> A one-legged black or dark-skinned boy from Brazilian folklore who wears a magical red cap, smokes a pipe, and travels in whirlwinds, playing pranks but rarely causing serious harm. October 31 is officially Saci Day in Brazil.
 
-[![API Version](https://img.shields.io/badge/api-v1.0.0-blue)]()
-[![Last Updated](https://img.shields.io/badge/updated-2026--01--14-green)]()
-[![Status](https://img.shields.io/badge/status-active-brightgreen)]()
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-07-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-documented-blue)
 
 ---
-
 ## Quick Reference
 
 | Property | Value |
-|----------|-------|
+|---|---|
 | **ID** | `saci` |
-| **Category** | ENTITY_SPIRIT / FAE_FOLKLORE |
-| **Classification** | Trickster / Mischievous spirit |
-| **First Recorded** | Colonial era (Afro-Brazilian synthesis) |
-| **Primary Region** | Brazil (national folklore) |
-| **Status** | Active folklore |
-| **National Day** | October 31 (Saci Day) |
+| **Category** | ENTITY_SPIRIT |
+| **Subcategory** | Brazilian trickster folklore figure |
+| **First recorded** | 1917-01-01 |
+| **Primary range** | Found across Brazil |
+| **Status** | documented |
 
 ---
-
 ## Overview
 
-The Saci is a beloved trickster figure from Brazilian folklore, depicted as a black or dark-skinned boy with only one leg who wears a magical red cap and smokes a pipe. The Saci is mischievous rather than malevolent, playing pranks like burning food, scaring animals, whistling at night, braiding horses' manes, and creating minor chaos.
-
-The Saci possesses magical powers including teleportation, creating whirlwinds (which it travels inside), invisibility, and various minor magical abilities. The red cap is the source of its power - removing the cap causes the Saci to lose its abilities and allows it to be captured.
-
-According to tradition, a Saci can be trapped in a bottle using a blessed rosary, and will grant a wish in exchange for freedom. The most common variant is the **Saci-pererê**, though regional variations exist. The Saci is not evil, just playful and annoying - its pranks are more irritating than harmful.
-
-The figure represents a synthesis of indigenous Tupi and African cultural traditions and has become a symbol of Afro-Brazilian culture. **October 31 is celebrated as Saci Day in Brazil** (as an alternative to Halloween), highlighting the figure's importance to Brazilian national identity.
+The Saci is one of the most beloved figures in Brazilian folklore: a one-legged Black or dark-skinned boy who wears a magical red cap (carapuça), smokes a long pipe, travels inside whirlwinds (redemoinhos), and plays mischief on humans and animals. The figure synthesises Indigenous Tupi–Guarani, African (especially Yoruba and Bantu), and European elements that converged in the colonial and post-colonial Brazilian interior. The Saci's pranks are characteristically irritating rather than malevolent: souring milk, snarling horses' manes, hiding household objects, breaking needles, scaring travellers and whistling at night. He is bound by classical folkloric vulnerabilities — he cannot cross running water, he fears blessed rosaries and straw crosses, and if his red cap is removed he loses his magic. A Saci can be captured by trapping him in a bottle (often with a blessed rosary on the cork), and a captured Saci will grant a wish in exchange for freedom. Three regional subtypes are usually distinguished: the canonical Saci-pererê (one-legged, Black), the milder Saci-trique, and the red-eyed Saci-saçurá. The figure was codified in print by Monteiro Lobato, who collected reader contributions in 1917, published a synthesis in 1918, and embedded the Saci in his 1921 children's book 'O Saci', after which the modern Saci-pererê became a national symbol. Federal Law 11.929 (2009) made October 31 'Saci Day' to celebrate the figure as an alternative to Halloween.
 
 ---
+## Names & Aliases
 
-## Etymology & Names
+| Name | Origin | Meaning |
+|---|---|---|
+| Saci-pererê | Brazilian Portuguese / Brazil | the canonical one-legged Black trickster form |
+| Saci-trique | Brazilian Portuguese / Brazil | milder, often biracial variant |
+| Saci-saçurá | Brazilian Portuguese / Brazil | red-eyed variant |
+| Çaci | Tupi | from Tupinambá 'çaci' meaning 'sick eye' or 'evil eye' |
 
-### Primary Name
-- **Saci** — Name of uncertain etymology; combination of indigenous and African influences
+## Etymology
 
-### Alternative Names
-- **Saci-pererê** — Most common full name (pererê possibly from Tupi)
-
----
-
-## Classification
-
-### Taxonomy
-```
-Category: ENTITY_SPIRIT
-├── Type: Trickster
-├── Subtype: Mischievous spirit
-└── Variant: Brazilian/Afro-Brazilian
-```
-
-### Related Phenomena
-
-| Phenomenon | Relationship | Description |
-|------------|--------------|-------------|
-| [Curupira](/curupira) | Cultural relation | Another Brazilian folklore figure |
-| [Leprechaun](/leprechaun) | Similar | Irish trickster with magical powers |
-| [Puck](/puck) | Similar | English trickster fairy |
-| [Duende](/duende) | Similar | Spanish/Latin American tricksters |
+- **Origin**: Tupi (Tupinambá), with influence from African languages of the Brazilian colonial period
+- **Meaning**: From Tupinambá 'çaci' ('sick eye' / 'evil eye') and 'pererê' ('jumpy, hopping'); the original referent may have been a cuckoo-family bird (the striped cuckoo, Tapera naevia)
+- **First use**: Indigenous Tupi-language usage well predating European contact; the modern Portuguese spelling was canonised in 19th- and early-20th-century Brazilian folklore literature
 
 ---
+## Related Phenomena
 
-## Characteristics
+- [Curupira](../curupira/) — _related_: Brazilian forest-protector spirit of Tupi origin, often paired with the Saci in Brazilian folklore
+- [Boitatá](../boitata/) — _related_: Brazilian fire serpent, a fellow figure in the Brazilian folkloric pantheon
+- [Duende](../duende/) — _similar_: Iberian household goblin, a partial structural analogue
+- [Leprechaun](../leprechaun/) — _similar_: Irish trickster spirit who likewise grants wishes when captured
 
-### Physical Description
+---
+## Physical Description
 
-| Attribute | Description | Confidence |
-|-----------|-------------|------------|
-| **Height** | 0.8 - 1.2 meters (2.6 - 4 feet) | Medium |
-| **Skin** | Black or dark complexion | Always |
-| **Age appearance** | Young boy | Always |
-| **Legs** | One leg only | Always |
+- **Height**: 1–1.4 meters _(low confidence)_
+- **Coloration**: dark brown / black skin, red cap
+- **Morphology**: Boyish, slightly built and short, with one leg, recognised at distance by the cap and the pipe.
 
-### Distinguishing Features
+### Features
 
 | Feature | Description | Frequency |
-|---------|-------------|-----------|
-| One leg | Has only one leg, hops around | Always |
-| Red cap | Magical red cap (power source) | Always |
-| Pipe | Constantly smokes a pipe | Always |
-| Dark skin | Black/dark-skinned boy | Always |
-| Child-like | Appears as young boy | Always |
+|---|---|---|
+| Single leg | Has only one leg (variously said to be the left or the right), and hops; the missing leg is sometimes said to have been lost in a fight with the Curupira | always |
+| Magical red cap (carapuça) | A red cap that is the source of his magic; if removed, he loses his powers and is captured | always |
+| Long pipe | A long-stemmed clay or wooden pipe is rarely absent from depictions | always |
+| Holes in the palms | Some traditions describe holes in the palms of his hands, through which captured objects slip | occasional |
+| Red eyes (Saci-saçurá variant) | Red, glowing eyes in the saçurá subtype | rare |
 
-### Reported Abilities
+## Reported Abilities
 
-| Ability | Description | Evidence Level |
-|---------|-------------|----------------|
-| Teleportation | Instantly transport from place to place | Folklore |
-| Whirlwind creation | Creates and travels inside whirlwinds | Folklore |
-| Invisibility | Can become invisible at will | Folklore |
-| Minor magic | Various small magical tricks | Folklore |
-| Pranks | Burns food, scares animals, creates chaos | Folklore |
-| Whistling | Distinctive whistling sounds | Folklore |
-| Horse braiding | Braids horses' manes at night | Folklore |
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Travel inside a whirlwind (redemoinho) | Moves through the air at speed inside small dust-devils; capturing the cap from a redemoinho is one method of capturing the Saci | always | folklore |
+| Invisibility | Becomes invisible at will, especially when wearing the red cap | common | folklore |
+| Transformation into a striped cuckoo | Some traditions identify the Saci with the bird Tapera naevia and allow him to take its form | occasional | folklore |
+| Domestic mischief | Curdles milk, tangles horses' manes, breaks tools, hides keys, frightens cattle, and sets minor obstacles for travellers | always | folklore |
+| Wish granting | Grants a single wish in exchange for freedom if captured (typically inside a bottle sealed with a rosary) | common | folklore |
 
-### Behavioral Patterns
+## Behavior
 
-- **Activity Period**: Any time, especially night
-- **Disposition**: Mischievous, playful, NOT malevolent
-- **Social Structure**: Solitary
-- **Habitat Preference**: Forests, rural areas, farms, anywhere humans live
-- **Pranks**: More annoying than harmful
-
-### The Red Cap (Source of Power)
-
-The Saci's magical red cap is crucial:
-- **Source of all powers** - without it, Saci is powerless
-- **Removing the cap** allows the Saci to be captured
-- **Cap must be kept** to control the Saci
-- **Similar to**: Leprechaun's gold, fairy weaknesses in global folklore
+- **Activity**: nocturnal
+- **Disposition**: neutral
+- **Social structure**: solitary
+- **Habitat**: rural farmsteads, forest edges, plantations, country roads
+- **Diet**: Reportedly drinks pinga (cachaça), smokes tobacco, and steals food
 
 ---
+## Distribution
 
-## Geographic Distribution
+Found across Brazil; particularly strongly attested in the Southeast (São Paulo, Minas Gerais, Rio de Janeiro), the South (Paraná, Santa Catarina, Rio Grande do Sul) and the Centre-West, with regional variants throughout the country.
 
-### Primary Range
+### Hotspots
 
-**All regions of Brazil**, particularly in rural and forested areas. Part of national Brazilian culture from north to south.
+| Location | Region | Sightings | Peak |
+|---|---|---|---|
+| Vale do Paraíba | São Paulo / Rio de Janeiro, Brazil |  | 19th–early 20th century |
 
 ---
-
 ## Historical Timeline
 
-### Origins
-
-Synthesis of:
-1. **Indigenous Tupi** traditions and folklore
-2. **African** cultural elements brought during colonial period
-3. **Portuguese** colonial influences
-
-Result: Unique Afro-Brazilian cultural figure
-
-### Key Events
-
 | Date | Event | Significance |
-|------|-------|--------------|
-| Colonial era | Cultural synthesis | Indigenous and African traditions merge |
-| Early 1900s | Literary popularization | Monteiro Lobato features Saci in literature |
-| 2005 | Saci Day established | October 31 declared National Saci Day |
-| Present | Cultural icon | Symbol of Brazilian and Afro-Brazilian identity |
+|---|---|---|
+| 1917-01-01 | Monteiro Lobato launches a public inquiry through the São Paulo newspaper 'O Estado de S. Paulo' soliciting Saci stories from readers | First systematic national collection of Saci folklore |
+| 1918-01-01 | Lobato publishes 'O Sacy-Pererê: Resultado de um Inquérito', synthesising the responses | Foundational 20th-century scholarly treatment |
+| 1921-01-01 | Lobato's children's book 'O Saci' is published | Embeds the Saci in Brazilian children's literature and the national imagination |
+| 2003-01-01 | Sociedade dos Observadores de Saci (SOSACI) and other groups campaign for 31 October as Saci Day in opposition to Halloween | Beginning of the legal recognition movement |
+| 2009-04-29 | Federal Law 11.929 establishes 31 October as the 'Dia do Saci' (Saci Day) in Brazil | Official national recognition of the Saci as cultural heritage |
 
-### Modern Era
+## Evidence
 
-The Saci is one of Brazil's most beloved folklore figures and a symbol of national cultural identity. **October 31 is celebrated as National Saci Day (Dia do Saci)** in Brazil, positioning the figure as a Brazilian alternative to Halloween. The Saci appears in children's media, literature, art, and represents Afro-Brazilian cultural heritage and pride.
+### Documentary
 
----
-
-## The Saci's Pranks
-
-### Classic Mischief
-
-1. **Kitchen chaos** - Burns food while cooks aren't looking
-2. **Animal scaring** - Frightens chickens and livestock
-3. **Horse braiding** - Intricately braids horses' manes overnight
-4. **Whistling** - Annoying nighttime whistles
-5. **Hidden objects** - Moves and hides household items
-6. **Minor accidents** - Causes small mishaps and confusion
-7. **Whirlwinds** - Creates dust devils and small whirlwinds
-
-### Not Evil, Just Annoying
-
-Important distinction:
-- **Pranks are irritating** but not dangerous
-- **Mischievous**, not malevolent
-- **Playful trickster**, not malicious spirit
-- **Minor inconveniences**, not serious harm
-- **Part of daily life**, explaining small misfortunes
+| Name | Date | Description | Status |
+|---|---|---|---|
+| Lobato 1918 inquiry monograph | 1918 | Monteiro Lobato's published synthesis of the 1917 newspaper inquiry into Brazilian Saci folklore. | verified |
+| Federal Law 11.929/2009 | 2009-04-29 | Brazilian federal law establishing 31 October as Saci Day. | verified |
 
 ---
-
-## Capturing the Saci
-
-### Traditional Method
-
-**Requirements**:
-1. Bottle with cork or lid
-2. Blessed rosary (from church)
-3. Patience and quick reflexes
-
-**Process**:
-1. **Remove the red cap** - Saci becomes powerless
-2. **Trap in bottle** - Use blessed rosary to complete capture
-3. **Cork the bottle** - Seal the Saci inside
-
-**Bargaining**:
-- Saci will **grant a wish** in exchange for freedom
-- **Release only after** wish is granted
-- **Keep the cap** as leverage
-
-### Similar Folklore
-- Genies in bottles (Middle Eastern)
-- Leprechaun capture (Irish)
-- Fairy binding (European)
-
----
-
-## Traditional Stories
-
-### Classic Saci Tales
-
-1. **The Burnt Dinner**
-   Cook leaves pot unattended for a moment. Returns to find food burnt. Hears whistling and laughter. Saci's work.
-
-2. **The Braided Horses**
-   Farmer finds horses' manes elaborately braided each morning. Sets watch at night, sees one-legged figure hopping between stables.
-
-3. **The Captured Saci**
-   Man removes Saci's cap, traps it in bottle with rosary. Saci grants wish for freedom. Man becomes wealthy but sometimes hears whistling.
-
-4. **The Whirlwind**
-   Children see small whirlwind approaching. Inside, glimpses of red cap and pipe smoke. Whirlwind passes, chickens are scattered.
-
----
-
-## Cultural Significance
-
-### Afro-Brazilian Cultural Heritage
-
-> ⚠️ **Cultural Sensitivity Note**: The Saci is important to Afro-Brazilian cultural identity and represents the synthesis and survival of African and indigenous traditions during the colonial period.
-
-**Cultural Importance**:
-- **Symbol of Afro-Brazilian culture** and pride
-- **Synthesis** of African and indigenous traditions
-- **Cultural resistance** - maintaining African heritage
-- **National identity** - uniquely Brazilian figure
-- **Alternative to cultural imperialism** (Saci Day vs. Halloween)
-
-### Saci Day (Dia do Saci)
-
-**October 31** is National Saci Day in Brazil:
-- Established by law in 2005
-- **Brazilian alternative to Halloween**
-- Celebrates Brazilian and Afro-Brazilian culture
-- Schools teach about Saci and Brazilian folklore
-- Cultural events and celebrations
-- **Asserts Brazilian cultural identity**
-
-### Symbolism
-
-- **Playfulness**: Joy and mischief in life
-- **Resilience**: One-legged but powerful and active
-- **Cultural synthesis**: African + Indigenous + Brazilian
-- **Trickster wisdom**: Teaching through pranks
-- **National pride**: Uniquely Brazilian cultural icon
-
-### Popular Culture
-
-**Literature**:
-- **Monteiro Lobato** - famous Brazilian author, featured Saci prominently
-- Brazilian children's books
-- Folklore collections
-
-**Media**:
-- Brazilian animated series
-- Children's television programs
-- Films and cartoons
-
-**Other**:
-- **National Saci Day** (October 31)
-- Video games and board games
-- Cultural festivals
-- Tourist merchandise
-- Symbol on products
-
----
-
-## Regional Variations
-
-### Saci-pererê
-Most common variant:
-- One leg
-- Red cap
-- Pipe smoking
-- All standard characteristics
-
-### Other Variants (Less Common)
-Regional folklore includes different types of Saci with varying characteristics, though Saci-pererê dominates Brazilian culture.
-
----
-
 ## Theories & Explanations
 
-### Cultural Interpretations
+### Paranormal / Cryptozoological
 
-1. **Cultural Synthesis Figure**
-   Created from blending of indigenous Tupi and African folklore traditions during colonial period.
+**Indigenous–African–European spirit synthesis** _(Monteiro Lobato, Câmara Cascudo)_
 
-2. **Social Teaching Story**
-   Used to explain minor misfortunes and teach children about consequences of mischief.
+The Saci is the result of a creolisation of Tupi-Guarani forest-spirit traditions with African (Yoruba, Bantu) and Iberian household-spirit motifs in colonial Brazil; he is therefore best understood as a folk spirit with multiple legitimate cultural roots.
 
-3. **Cultural Identity Symbol**
-   Represents Afro-Brazilian culture and resistance to cultural imperialism (especially via Saci Day vs. Halloween).
+### Skeptical
 
-4. **Trickster Spirit**
-   Traditional perspective: genuine mischievous spirit from Afro-Brazilian cosmology.
+**Folkloric figure** _(Brazilian folklorists generally)_
 
----
+The Saci is a folkloric / literary figure rather than a claimed extant entity; sightings are not part of the modern tradition. The folklore explains household phenomena (curdled milk, tangled manes, lost objects) and disorienting experiences (whirlwinds, will-o'-the-wisp) within a familiar narrative idiom.
 
-## Protection & Dealing with Saci
 
-### Traditional Advice
+## Indigenous Perspectives
 
-**If you suspect Saci**:
-1. Look for signs: burnt food, braided horses, whistling
-2. Watch for small whirlwinds
-3. Keep blessed rosary handy
-4. Don't anger it - pranks will intensify
+> ⚠️ **Modern uses of the Saci often conflate Indigenous and Afro-Brazilian sources. Care is appropriate to distinguish these strands and to credit Indigenous and Black communities for the figure's continuing cultural life.**
 
-**To capture** (if you dare):
-1. Wait for opportunity to grab red cap
-2. Have bottle and rosary ready
-3. Act quickly - Saci can teleport
-4. Bargain fairly for wish
+**Cultures**: Tupinambá, Tupi-Guarani peoples
 
-**To appease**:
-- Leave small offerings
-- Don't take pranks too seriously
-- Laugh along with the mischief
-- Respect Brazilian folklore traditions
+The Saci has Indigenous Tupi roots and the term 'çaci' belongs to Tupinambá vocabulary; he is also strongly identified with Afro-Brazilian heritage through the red cap and the Black-boy depiction.
+
+_Guidelines: Treat the Saci as a living cultural symbol rather than as a quaint relic; cite Brazilian folklorists and Indigenous and Afro-Brazilian writers in preference to colonial sources._
+
+## Popular Culture
+
+**Literature**: Monteiro Lobato — 'O Sacy-Pererê: Resultado de um Inquérito' (1918); Monteiro Lobato — 'O Saci' (1921); Câmara Cascudo — 'Geografia dos Mitos Brasileiros' (1947); Maurício de Sousa — Saci appears throughout 'Turma da Mônica' comics from the 1970s onward
+
+**Film / TV**: Saci (TV Cultura children's series, 1996); Sítio do Picapau Amarelo (multiple TV adaptations of Lobato's work, 1977 onward)
+
+**Games**: Recurrent character in Brazilian-developed video and tabletop games
+
+**Other**: Federal 'Dia do Saci' (October 31), instituted by Law 11.929/2009; Mascot of multiple Brazilian football and athletic clubs; Sociedade dos Observadores de Saci (SOSACI) cultural campaign
 
 ---
+## Research
 
-## Respect & Cultural Guidelines
+### Researchers
 
-When engaging with Saci folklore:
+| Name | Affiliation | Contribution | Period |
+|---|---|---|---|
+| Monteiro Lobato | Editora Monteiro Lobato; O Estado de S. Paulo | Conducted the 1917 newspaper inquiry into Saci traditions and published the foundational 1918 monograph and 1921 children's book | 1917–1921 |
+| Luís da Câmara Cascudo | Universidade Federal do Rio Grande do Norte | Major 20th-century Brazilian folklorist; comprehensive treatment of the Saci in 'Geografia dos Mitos Brasileiros' and the 'Dicionário do Folclore Brasileiro' | 1940s–1980s |
 
-1. **Acknowledge Afro-Brazilian ownership** of this cultural heritage
-2. **Recognize historical context** of cultural synthesis
-3. **Support Saci Day** as Brazilian cultural celebration
-4. **Understand cultural resistance** aspect (vs. Halloween)
-5. **Appreciate synthesis** of African and indigenous traditions
-6. **Don't trivialize** - important cultural symbol
-7. **Celebrate Brazilian identity** represented by Saci
+### Organizations
 
----
+- [Sociedade dos Observadores de Saci (SOSACI)](#) — Public preservation and promotion of Saci folklore
 
-## API Reference
-
-Machine-readable data is available in [`api.json`](api.json).
-
-### Direct Access
-
-```
-Raw JSON: https://raw.githubusercontent.com/wyrdness/saci/main/api.json
-```
+Brazilian folkloristics continues to publish on the Saci; recent work from Afro-Brazilian and Indigenous studies emphasises the figure's complex multi-rooted heritage.
 
 ---
+## Sources
 
-## Sources & References
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
 
-See [SOURCES.md](SOURCES.md) for complete bibliography.
+
+## How to Report a Sighting
+
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
 
 ---
-
 ## License
 
-- **Content**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Data**: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
 
 ---
-
-<div align="center">
-
-*Part of the [Wyrdness](https://github.com/wyrdness) Paranormal Archive*
-
-[Suggest Correction](../../issues/new?template=correction.yml) • [Full API](api.json)
-
-**🇧🇷 Happy Saci Day - October 31! 🇧🇷**
-
-</div>
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._

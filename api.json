@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/saci",
     "maintainers": [
       {
@@ -16,72 +16,136 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "saci",
     "name": "Saci",
-    "aliases": [],
+    "aliases": [
+      { "name": "Saci-pererê", "language": "Brazilian Portuguese", "region": "Brazil", "meaning": "the canonical one-legged Black trickster form" },
+      { "name": "Saci-trique", "language": "Brazilian Portuguese", "region": "Brazil", "meaning": "milder, often biracial variant" },
+      { "name": "Saci-saçurá", "language": "Brazilian Portuguese", "region": "Brazil", "meaning": "red-eyed variant" },
+      { "name": "Çaci", "language": "Tupi", "meaning": "from Tupinambá 'çaci' meaning 'sick eye' or 'evil eye'" }
+    ],
     "category": "ENTITY_SPIRIT",
-    "subcategory": "Mischievous spirit",
+    "subcategory": "Brazilian trickster folklore figure",
     "tags": [
+      "brazil",
       "folklore",
-      "mythology"
+      "trickster",
+      "afro-brazilian",
+      "tupi-guarani",
+      "south-america",
+      "household-spirit"
     ],
     "status": "documented",
     "description": {
-      "summary": "The Saci is a beloved trickster figure from Brazilian folklore, depicted as a black or dark-skinned boy with only one leg who wears a magical red cap and smokes a pipe.",
-      "full": "The Saci is a beloved trickster figure from Brazilian folklore, depicted as a black or dark-skinned boy with only one leg who wears a magical red cap and smokes a pipe. The Saci is mischievous rather than malevolent, playing pranks like burning food, scaring animals, whistling at night, braiding horses' manes, and creating minor chaos. The Saci possesses magical powers including teleportation, creating whirlwinds (which it travels inside), invisibility, and various minor magical abilities. The red cap is the source of its power - removing the cap causes the Saci to lose its abilities and allows it to be captured. According to tradition, a Saci can be trapped in a bottle using a blessed rosary, and will grant a wish in exchange for freedom. The most common variant is the **Saci-pererê**, though regional variations exist. The Saci is not evil, just playful and annoying - its pranks are more irritating than harmful. The figure represents a synthesis of indigenous Tupi and African cultural traditions and has become a symbol of Afro-Brazilian culture. **October 31 is celebrated as Saci Day in Brazil** (as an alternative to Halloween), highlighting the figure's importance to Brazilian national identity."
+      "summary": "A one-legged black or dark-skinned boy from Brazilian folklore who wears a magical red cap, smokes a pipe, and travels in whirlwinds, playing pranks but rarely causing serious harm. October 31 is officially Saci Day in Brazil.",
+      "full": "The Saci is one of the most beloved figures in Brazilian folklore: a one-legged Black or dark-skinned boy who wears a magical red cap (carapuça), smokes a long pipe, travels inside whirlwinds (redemoinhos), and plays mischief on humans and animals. The figure synthesises Indigenous Tupi–Guarani, African (especially Yoruba and Bantu), and European elements that converged in the colonial and post-colonial Brazilian interior. The Saci's pranks are characteristically irritating rather than malevolent: souring milk, snarling horses' manes, hiding household objects, breaking needles, scaring travellers and whistling at night. He is bound by classical folkloric vulnerabilities — he cannot cross running water, he fears blessed rosaries and straw crosses, and if his red cap is removed he loses his magic. A Saci can be captured by trapping him in a bottle (often with a blessed rosary on the cork), and a captured Saci will grant a wish in exchange for freedom. Three regional subtypes are usually distinguished: the canonical Saci-pererê (one-legged, Black), the milder Saci-trique, and the red-eyed Saci-saçurá. The figure was codified in print by Monteiro Lobato, who collected reader contributions in 1917, published a synthesis in 1918, and embedded the Saci in his 1921 children's book 'O Saci', after which the modern Saci-pererê became a national symbol. Federal Law 11.929 (2009) made October 31 'Saci Day' to celebrate the figure as an alternative to Halloween."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Tupi (Tupinambá), with influence from African languages of the Brazilian colonial period",
+      "meaning": "From Tupinambá 'çaci' ('sick eye' / 'evil eye') and 'pererê' ('jumpy, hopping'); the original referent may have been a cuckoo-family bird (the striped cuckoo, Tapera naevia)",
+      "first_use": "Indigenous Tupi-language usage well predating European contact; the modern Portuguese spelling was canonised in 19th- and early-20th-century Brazilian folklore literature"
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "ENTITY_SPIRIT",
-      "type": "Mischievous spirit",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Trickster spirit",
+      "subtype": "One-legged folkloric prankster",
+      "variant": "Brazilian (Saci-pererê)"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "curupira", "name": "Curupira", "relationship": "related", "description": "Brazilian forest-protector spirit of Tupi origin, often paired with the Saci in Brazilian folklore" },
+      { "id": "boitata", "name": "Boitatá", "relationship": "related", "description": "Brazilian fire serpent, a fellow figure in the Brazilian folkloric pantheon" },
+      { "id": "duende", "name": "Duende", "relationship": "similar", "description": "Iberian household goblin, a partial structural analogue" },
+      { "id": "leprechaun", "name": "Leprechaun", "relationship": "similar", "description": "Irish trickster spirit who likewise grants wishes when captured" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 1.0, "max": 1.4, "unit": "meters", "confidence": "low" },
+      "coloration": ["dark brown / black skin", "red cap"],
+      "features": [
+        { "feature": "Single leg", "description": "Has only one leg (variously said to be the left or the right), and hops; the missing leg is sometimes said to have been lost in a fight with the Curupira", "frequency": "always" },
+        { "feature": "Magical red cap (carapuça)", "description": "A red cap that is the source of his magic; if removed, he loses his powers and is captured", "frequency": "always" },
+        { "feature": "Long pipe", "description": "A long-stemmed clay or wooden pipe is rarely absent from depictions", "frequency": "always" },
+        { "feature": "Holes in the palms", "description": "Some traditions describe holes in the palms of his hands, through which captured objects slip", "frequency": "occasional" },
+        { "feature": "Red eyes (Saci-saçurá variant)", "description": "Red, glowing eyes in the saçurá subtype", "frequency": "rare" }
+      ],
+      "morphology": "Boyish, slightly built and short, with one leg, recognised at distance by the cap and the pipe."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Travel inside a whirlwind (redemoinho)", "description": "Moves through the air at speed inside small dust-devils; capturing the cap from a redemoinho is one method of capturing the Saci", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Invisibility", "description": "Becomes invisible at will, especially when wearing the red cap", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Transformation into a striped cuckoo", "description": "Some traditions identify the Saci with the bird Tapera naevia and allow him to take its form", "frequency": "occasional", "evidence_level": "folklore" },
+      { "ability": "Domestic mischief", "description": "Curdles milk, tangles horses' manes, breaks tools, hides keys, frightens cattle, and sets minor obstacles for travellers", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Wish granting", "description": "Grants a single wish in exchange for freedom if captured (typically inside a bottle sealed with a rosary)", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "neutral",
+      "social_structure": "solitary",
+      "habitat_preference": ["rural farmsteads", "forest edges", "plantations", "country roads"],
+      "diet": "Reportedly drinks pinga (cachaça), smokes tobacco, and steals food",
+      "patterns": [
+        "Cannot cross running water — crossing a stream is a classic escape from a pursuing Saci",
+        "Avoided by laying a blessed rosary or straw cross at thresholds",
+        "Can be captured by stealing his cap or sealing him in a bottle"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Found across Brazil; particularly strongly attested in the Southeast (São Paulo, Minas Gerais, Rio de Janeiro), the South (Paraná, Santa Catarina, Rio Grande do Sul) and the Centre-West, with regional variants throughout the country.",
+      "continents": ["South America"],
+      "countries": ["Brazil"],
+      "regions": ["Southeast Brazil", "South Brazil", "Centre-West Brazil"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Vale do Paraíba",
+        "location": {
+          "description": "Paraíba River Valley between São Paulo and Rio de Janeiro, the heartland of Monteiro Lobato's collection of Saci stories",
+          "country": "Brazil",
+          "region": "São Paulo / Rio de Janeiro"
+        },
+        "peak_period": "19th–early 20th century",
+        "notes": "Source region for many of the stories collected in Lobato's 1917 newspaper inquiry"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "Pre-contact",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Indigenous Tupi-Guarani oral tradition"
+      },
+      "peak_activity_periods": [
+        { "period": "1917–1921", "description": "Monteiro Lobato's newspaper inquiry, 1918 monograph and 1921 children's book consolidate the modern Saci figure" },
+        { "period": "2003–present", "description": "Movement to establish 31 October as Saci Day, culminating in Federal Law 11.929 of 2009" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Tupi-Guarani Indigenous traditions of small one-legged forest spirits, blended in the colonial period with West African (Yoruba, Bantu) and Iberian household-spirit motifs to produce the modern Saci-pererê.",
+      "earliest_accounts": "Pre-contact Indigenous oral traditions; the Tupinambá 'çaci' / cuckoo-bird association is recorded in early colonial Tupi vocabularies. 19th-century Brazilian folklore writers documented the figure regionally; Monteiro Lobato's inquiry of 1917 is the first systematic national collection.",
+      "folklore_connections": "Connected to the Curupira (forest protector), the Mula sem cabeça, and to the broader cycle of Brazilian small spirits; structurally analogous to leprechauns (wish granted to captor) and Iberian duendes (household spirits)."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1917-01-01", "event": "Monteiro Lobato launches a public inquiry through the São Paulo newspaper 'O Estado de S. Paulo' soliciting Saci stories from readers", "significance": "First systematic national collection of Saci folklore", "source": "Lobato, M. (1918), 'O Sacy-Pererê: Resultado de um Inquérito'" },
+      { "date": "1918-01-01", "event": "Lobato publishes 'O Sacy-Pererê: Resultado de um Inquérito', synthesising the responses", "significance": "Foundational 20th-century scholarly treatment", "source": "Lobato, M. (1918)" },
+      { "date": "1921-01-01", "event": "Lobato's children's book 'O Saci' is published", "significance": "Embeds the Saci in Brazilian children's literature and the national imagination", "source": "Lobato, M. (1921), 'O Saci'" },
+      { "date": "2003-01-01", "event": "Sociedade dos Observadores de Saci (SOSACI) and other groups campaign for 31 October as Saci Day in opposition to Halloween", "significance": "Beginning of the legal recognition movement", "source": "SOSACI press materials" },
+      { "date": "2009-04-29", "event": "Federal Law 11.929 establishes 31 October as the 'Dia do Saci' (Saci Day) in Brazil", "significance": "Official national recognition of the Saci as cultural heritage", "source": "Lei nº 11.929, de 29 de abril de 2009 (Brazil)" }
+    ],
+    "modern_era": "The Saci is today one of the most recognised symbols of Brazilian folkloric identity, a recurring presence in children's literature, television, comics (especially Maurício de Sousa's 'Turma da Mônica'), advertising, and public-school folklore curricula. He has been adopted by Afro-Brazilian and Indigenous-rights movements as a vehicle for cultural pride."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -92,35 +156,115 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "saci-evidence-lobato-1918",
+        "type": "monograph",
+        "name": "Lobato 1918 inquiry monograph",
+        "date": "1918",
+        "description": "Monteiro Lobato's published synthesis of the 1917 newspaper inquiry into Brazilian Saci folklore.",
+        "status": "verified",
+        "analysis": "Verified primary collection of Brazilian oral Saci tradition.",
+        "source": "Lobato, M. (1918), 'O Sacy-Pererê: Resultado de um Inquérito'"
+      },
+      {
+        "id": "saci-evidence-lei-11929",
+        "type": "legislation",
+        "name": "Federal Law 11.929/2009",
+        "date": "2009-04-29",
+        "description": "Brazilian federal law establishing 31 October as Saci Day.",
+        "status": "verified",
+        "analysis": "Official act of national recognition.",
+        "source": "Lei nº 11.929, de 29 de abril de 2009"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Indigenous–African–European spirit synthesis",
+        "description": "The Saci is the result of a creolisation of Tupi-Guarani forest-spirit traditions with African (Yoruba, Bantu) and Iberian household-spirit motifs in colonial Brazil; he is therefore best understood as a folk spirit with multiple legitimate cultural roots.",
+        "proponents": ["Monteiro Lobato", "Câmara Cascudo"],
+        "evidence_cited": ["Tupi-language 'çaci' attestation", "African-origin red-cap motifs", "Convergence of attributes only in Brazilian sources"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Folkloric figure",
+        "description": "The Saci is a folkloric / literary figure rather than a claimed extant entity; sightings are not part of the modern tradition. The folklore explains household phenomena (curdled milk, tangled manes, lost objects) and disorienting experiences (whirlwinds, will-o'-the-wisp) within a familiar narrative idiom.",
+        "proponents": ["Brazilian folklorists generally"],
+        "evidence_cited": ["Folkloric explanatory function", "Absence of modern investigative claims"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Brazilian rural Saci-pererê tradition",
+        "Tupi-Guarani forest-spirit traditions",
+        "Afro-Brazilian household-spirit traditions"
+      ],
+      "stories": [
+        "Lobato's 1917 inquiry stories from Vale do Paraíba",
+        "The capture-the-Saci-in-a-bottle narrative",
+        "Bezzera-de-Menezes and other regional Saci tales"
+      ],
+      "beliefs": "Rural traditions advise hanging a blessed rosary, leaving a knot in a strand of straw, or carrying wormwood to protect against Saci mischief. Crossing running water is the classic means of escape."
+    },
+    "indigenous": {
+      "cultures": ["Tupinambá", "Tupi-Guarani peoples"],
+      "significance": "The Saci has Indigenous Tupi roots and the term 'çaci' belongs to Tupinambá vocabulary; he is also strongly identified with Afro-Brazilian heritage through the red cap and the Black-boy depiction.",
+      "sensitivity_note": "Modern uses of the Saci often conflate Indigenous and Afro-Brazilian sources. Care is appropriate to distinguish these strands and to credit Indigenous and Black communities for the figure's continuing cultural life.",
+      "respect_guidelines": "Treat the Saci as a living cultural symbol rather than as a quaint relic; cite Brazilian folklorists and Indigenous and Afro-Brazilian writers in preference to colonial sources."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "Monteiro Lobato — 'O Sacy-Pererê: Resultado de um Inquérito' (1918)",
+        "Monteiro Lobato — 'O Saci' (1921)",
+        "Câmara Cascudo — 'Geografia dos Mitos Brasileiros' (1947)",
+        "Maurício de Sousa — Saci appears throughout 'Turma da Mônica' comics from the 1970s onward"
+      ],
+      "film_tv": [
+        "Saci (TV Cultura children's series, 1996)",
+        "Sítio do Picapau Amarelo (multiple TV adaptations of Lobato's work, 1977 onward)"
+      ],
+      "games": [
+        "Recurrent character in Brazilian-developed video and tabletop games"
+      ],
+      "other": [
+        "Federal 'Dia do Saci' (October 31), instituted by Law 11.929/2009",
+        "Mascot of multiple Brazilian football and athletic clubs",
+        "Sociedade dos Observadores de Saci (SOSACI) cultural campaign"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Monteiro Lobato", "affiliation": "Editora Monteiro Lobato; O Estado de S. Paulo", "contribution": "Conducted the 1917 newspaper inquiry into Saci traditions and published the foundational 1918 monograph and 1921 children's book", "period": "1917–1921" },
+      { "name": "Luís da Câmara Cascudo", "affiliation": "Universidade Federal do Rio Grande do Norte", "contribution": "Major 20th-century Brazilian folklorist; comprehensive treatment of the Saci in 'Geografia dos Mitos Brasileiros' and the 'Dicionário do Folclore Brasileiro'", "period": "1940s–1980s" }
+    ],
+    "organizations": [
+      { "name": "Sociedade dos Observadores de Saci (SOSACI)", "focus": "Public preservation and promotion of Saci folklore" }
+    ],
+    "ongoing_studies": "Brazilian folkloristics continues to publish on the Saci; recent work from Afro-Brazilian and Indigenous studies emphasises the figure's complex multi-rooted heritage."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-saci", "type": "website", "title": "Saci (Brazilian folklore) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Saci_(Brazilian_folklore)", "accessed": "2026-05-07" },
+    { "id": "lobato-1918", "type": "book", "title": "O Sacy-Pererê: Resultado de um Inquérito", "authors": ["Monteiro Lobato"], "publication": "Tipografia da Casa Mayença", "date": "1918" },
+    { "id": "lobato-1921", "type": "book", "title": "O Saci", "authors": ["Monteiro Lobato"], "publication": "Editora Monteiro Lobato", "date": "1921" },
+    { "id": "cascudo-1947", "type": "book", "title": "Geografia dos Mitos Brasileiros", "authors": ["Luís da Câmara Cascudo"], "publication": "José Olympio", "date": "1947" },
+    { "id": "lei-11929", "type": "other", "title": "Lei nº 11.929, de 29 de abril de 2009 — institui o Dia Nacional do Saci", "publication": "Diário Oficial da União, Brazil", "date": "2009-04-29" }
+  ]
 }
